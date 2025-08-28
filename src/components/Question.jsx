@@ -6,7 +6,7 @@ const Question = (props) => {
 
   return (
     <>
-      <div className="flex flex-col mt-4">
+      <div className="flex flex-col mt-4 mb-10">
         <h1 className="text-xl md:text-3xl font-bold leading-normal">
           {question}
         </h1>

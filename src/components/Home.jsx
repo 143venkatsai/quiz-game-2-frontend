@@ -130,8 +130,7 @@ const Home = () => {
             </div>
           </div>
 
-          {/* className="absolute bottom-0 w-full flex justify-between left-0 px-4 md:px-20 py-8" */}
-          <div className="mt-4 flex justify-between items-center">
+          <div className="flex justify-between items-center">
             <div className="flex items-center gap-4">
               <button
                 onClick={() => changeQuestion("prev")}
